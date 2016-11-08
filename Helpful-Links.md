@@ -1,0 +1,6 @@
+Throw up any links you found useful while working on the project thus far
+
+### Working with Steam VR Plugin
+* [Room-scale VR using Unity3d](https://medium.com/@dariony/room-scale-vr-using-unity3d-da39919d1063#.wxusynwq3)
+
+
