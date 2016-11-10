@@ -15,5 +15,8 @@
 * Some sort of object with a keypad to type in a 4-digit code
 * When trying to open locked objects w/o key, implement a sound of a lock “jiggling” or a message pop-up that says “locked”
 * Potential to have to combine objects?
+* Trashcan with clue in bottom 
 
 # Actual Sequence of Events
+* Start next to table with intro note and tools to start (flashlight)
+* 
