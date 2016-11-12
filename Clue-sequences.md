@@ -27,7 +27,7 @@
 ### Rest of plot:
 * Start next to table with intro note and tools to start (flashlight)
 * Locked safe underneath the table, need to find code to open
-       * Code for the safe is on the license plate of the car
+ * Code for the safe is on the license plate of the car
 * Dimmed lights in the garage
 * Key in bottom of trash can under some crumpled paper that they have to take out first
 * Key opens cabinet door, one fuse inside
