@@ -23,7 +23,8 @@
 * One in the locked toolbox next to screwdriver; key is in safe under starting table
 * One in the locked car, under seat or in glove compartment; key is on floor under pool table
 * One in the locked cabinet; key in trashcan
-## Rest of plot:
+
+#### Rest of plot:
 * Start next to table with intro note and tools to start (flashlight)
 * Locked safe underneath the table, need to find code to open
 * Dimmed lights in the garage
