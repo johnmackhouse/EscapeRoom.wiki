@@ -36,6 +36,6 @@
  * Key opens cabinet door, one fuse inside
 * User needs to find quarters/dollar bill to operate the pool table
  * Put in money, balls appear in triangle on table
- * Pick up pool cue, hit the cue ball to break, 4/5 balls fall into pockets and roll down
+ * Pick up pool cue, hit the cue ball to break, 3/4 balls fall into pockets and roll down
  * balls line up in color order of the fuses that need to be placed in box
 * Key to the car is on floor under pool table
