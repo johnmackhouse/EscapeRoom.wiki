@@ -24,6 +24,13 @@
 * One in the locked car, under seat or in glove compartment; key is on floor under pool table
 * One in the locked cabinet; key in trashcan
 
+### Quarter Locations:
+* One on the starting table
+* One in bottom of trash can with key
+* One in one of the unlocked cabinets
+* One sitting on side of pool table on top of the slot and a note
+ * Note says: "Need 3 more to play!
+
 ### Rest of plot:
 * Start next to table with intro note and tools to start (flashlight)
  * Note says:
@@ -37,12 +44,6 @@
 * Key in bottom of trash can under some crumpled paper that they have to take out first
  * Key opens cabinet door, one fuse inside
 * User needs to find quarters/dollar bill to operate the pool table
-#### Quarter Locations:
-  * One on the starting table
-  * One in bottom of trash can with key
-  * One in one of the unlocked cabinets
-  * One sitting on side of pool table on top of the slot and a note
-   * Note says: "Need 3 more to play!
  * Put in money, balls appear in triangle on table
  * Pick up pool cue, hit the cue ball to break, 3/4 balls fall into pockets and roll down
  * balls line up in color order of the fuses that need to be placed in box
