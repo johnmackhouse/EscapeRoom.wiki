@@ -18,5 +18,16 @@
 * Trashcan with clue in bottom 
 
 # Actual Sequence of Events
+* MAIN PLOT: User needs to find 3 fuses to place in the fusebox to give power to the garage door so they can escape
 * Start next to table with intro note and tools to start (flashlight)
-* 
+* Locked safe underneath the table, need to find code to open
+* Dimmed lights in the garage
+* Key in bottom of trash can under some crumpled paper that they have to take out first
+* Key opens cabinet door, one fuse inside
+* User needs to find quarters/dollar bill to operate the pool table
+* Put in money, balls appear in triangle on table
+* Pick up pool cue, hit the cue ball to break, 4/5 balls roll down and give a code to open the safe under the table
+* OR, balls line up in color order of the fuses that need to be placed in box
+* Safe under the table has a key, key opens the toolbox drawer that has the screwdriver
+* Need screwdriver to open the fusebox
+* Fusebox would open, have a note taped to inside saying "Need to fix these"
