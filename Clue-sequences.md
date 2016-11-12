@@ -31,3 +31,4 @@
 * Safe under the table has a key, key opens the toolbox drawer that has the screwdriver
 * Need screwdriver to open the fusebox
 * Fusebox would open, have a note taped to inside saying "Need to fix these"
+* License plate on car also has a code written on it
