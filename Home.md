@@ -6,3 +6,4 @@ Quick links:
 * [Proposal and Checkpoints](https://github.com/johnmackhouse/EscapeRoom/wiki/Proposal-and-Checkpoints)
 * [Sequence Of Clues](https://github.com/johnmackhouse/EscapeRoom/wiki/Clue-sequences)
 * [Helpful links](https://github.com/johnmackhouse/EscapeRoom/wiki/helpful-links)
+* [Hours Log](https://github.com/johnmackhouse/EscapeRoom/wiki/hours-log)
