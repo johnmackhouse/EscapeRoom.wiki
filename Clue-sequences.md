@@ -18,7 +18,12 @@
 * Trashcan with clue in bottom 
 
 # Actual Sequence of Events
-* MAIN PLOT: User needs to find 3 fuses to place in the fusebox to give power to the garage door so they can escape
+## MAIN PLOT: User needs to find 3 fuses to place in the fusebox to give power to the garage door so they can escape
+### Fuse locations:
+* One in the locked toolbox next to screwdriver; key is in safe under starting table
+* One in the locked car, under seat or in glove compartment; key is on floor under pool table
+* One in the locked cabinet; key in trashcan
+### Rest of plot:
 * Start next to table with intro note and tools to start (flashlight)
 * Locked safe underneath the table, need to find code to open
 * Dimmed lights in the garage
@@ -32,3 +37,4 @@
 * Need screwdriver to open the fusebox
 * Fusebox would open, have a note taped to inside saying "Need to fix these"
 * License plate on car also has a code written on it
+* Key to the car is on floor under pool table
