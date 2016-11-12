@@ -43,7 +43,7 @@
 * Fusebox would open, have a note taped to inside saying "Need to fix these"
 * Key in bottom of trash can under some crumpled paper that they have to take out first
  * Key opens cabinet door, one fuse inside
-* User needs to find quarters/dollar bill to operate the pool table
+* User needs to find quarters to operate the pool table
  * Put in money, balls appear in triangle on table
  * Pick up pool cue, hit the cue ball to break, 3/4 balls fall into pockets and roll down
  * balls line up in color order of the fuses that need to be placed in box
