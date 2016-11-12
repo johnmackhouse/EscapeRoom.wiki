@@ -37,7 +37,7 @@
 * Key in bottom of trash can under some crumpled paper that they have to take out first
  * Key opens cabinet door, one fuse inside
 * User needs to find quarters/dollar bill to operate the pool table
- * Quarter Locations:
+#### Quarter Locations:
   * One on the starting table
   * One in bottom of trash can with key
   * One in one of the unlocked cabinets
