@@ -7,3 +7,4 @@ Quick links:
 * [Sequence Of Clues](https://github.com/johnmackhouse/EscapeRoom/wiki/Clue-sequences)
 * [Helpful links](https://github.com/johnmackhouse/EscapeRoom/wiki/helpful-links)
 * [Hours Log](https://github.com/johnmackhouse/EscapeRoom/wiki/hours-log)
+* [Next Steps](https://github.com/johnmackhouse/EscapeRoom/wiki/next-steps)
