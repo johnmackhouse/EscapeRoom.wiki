@@ -9,4 +9,4 @@ Quick links:
 * [Hours Log](https://github.com/johnmackhouse/EscapeRoom/wiki/hours-log)
 * [Next Steps](https://github.com/johnmackhouse/EscapeRoom/wiki/next-steps)
 
-[VRTK](https://github.com/thestonefox/VRTK/tree/master/Assets/VRTK)
+[VRTK Link](https://github.com/thestonefox/VRTK/tree/master/Assets/VRTK)
