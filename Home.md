@@ -8,3 +8,5 @@ Quick links:
 * [Helpful links](https://github.com/johnmackhouse/EscapeRoom/wiki/helpful-links)
 * [Hours Log](https://github.com/johnmackhouse/EscapeRoom/wiki/hours-log)
 * [Next Steps](https://github.com/johnmackhouse/EscapeRoom/wiki/next-steps)
+
+[VRTK](https://github.com/thestonefox/VRTK/tree/master/Assets/VRTK)
