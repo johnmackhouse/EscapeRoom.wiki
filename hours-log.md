@@ -4,9 +4,10 @@
 * 11/12: 2 hours spent building/designing the room and solidifying plot; starting to map to the Vive
 * 11/19: 2 hours spent getting controllers and camera tracking working in room/more design details
 * 11/20: 2 1/2 hours getting teleporting working in our scene and editing movement
+* 11/28: 2 hours spent working on being able to interact with items in our scene (picking up/throwing etc.)
 
 
-### Total Hours: 6 1/2
+### Total Hours: 8 1/2
 
 ## Mack
 * 11/12: 2 hours spent building/designing the room and solidifying plot; starting to map to the Vive
